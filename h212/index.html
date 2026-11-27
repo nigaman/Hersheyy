@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf6ee">
+<title>For You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Great+Vibes&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating petals + glow (filled by script.js) -->
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<!-- ============ PAGE 1: CAN WE TALK ============ -->
+<section class="page hero" data-page="0">
+  <p class="eyebrow">for Hersheyy</p> <!-- EDIT: her name -->
+  <h1>Can we <em>talk?</em></h1>
+  <p class="lead">I know i've messed up just this one chance.</p>
+  <button class="envelope" type="button" aria-label="Open the envelope">
+    <span class="flap"></span>
+    <span class="seal">♥</span>
+    <!-- EDIT: short line on the paper inside the envelope -->
+    <span class="paper">A step towards old me</span>
+    <span class="pocket"></span>
+  </button>
+  <button class="btn btn-main reveal-after" type="button" data-go="1" hidden>Open it →</button>
+</section>
+
+<!-- ============ PAGE 2: APOLOGY ============ -->
+<section class="page narrow" data-page="1">
+  <p class="eyebrow">chapter one</p>
+  <h1>I know I <em>messed up.</em></h1>
+  <div class="divider" aria-hidden="true">❦</div>
+  <article class="card-soft">
+    <!-- EDIT: write your real apology in your own words. Own it, no excuses. -->
+    <p>I am Sorry</p>
+    <p>I genuenly am sorry, sorry to always make you come to me, sorry for always make you cry, sorry for always make you feeled unloved, sorry for making youre these past week worst when youregoing through hell</p>
+    <p>But even if kahi pan houde all I need is you I may have not said this but I really need you, tula asa vatel ki how easily ive let you gooo but its not easy but ill try to be the person the old me what you fell for back and ill WIN YOU OVER again and again </p>
+    <p class="hand">I am truly sorry, Harshita.</p>
+  </article>
+  <details class="surprise">
+    <summary>small truth</summary>
+    <!-- EDIT: a tiny honest line -->
+    <p>I'll do anything for you and everything </p>
+  </details>
+</section>
+
+<!-- ============ PAGE 3: LETTER ============ -->
+<section class="page narrow" data-page="2">
+  <p class="eyebrow">chapter two</p>
+  <h1>If I could <em>rewind time...</em></h1>
+  <div class="divider" aria-hidden="true">❦</div>
+  <article class="letter">
+    <p class="hand">Babe,</p> <!-- EDIT -->
+    <!-- EDIT: your letter. Each paragraph fades in one by one. Add more <p class="hand line"> if you want -->
+    <p class="hand line">I know i dont deserve you not once ive thought of it but i swear ill work on myself and im really sorry for all the things happned at the past because of me </p>
+    <p class="hand line">I know I was very bad you were not physically feeling well and im sorry for always trying to break youre heart but i really need you i just want a understanding relationship with you and always ill be with you until my last breath whateever happned because of my ego or whatever maybe the reasons im sorry but ill never ket you go and ill never let you go from now on into that numb stage</p>
+    <p class="hand line">Moreover all is need is you and i really need you more and more also I see my life with you my future with you and also my entire life with you and only YOU harshita, Ill never let go off you and youre hand that smile that hug everything</p>
+    <p class="hand sign">I love you Harshita,...V</p> <!-- EDIT -->
+  </article>
+</section>
+
+<!-- ============ PAGE 4: MEMORIES ============ -->
+<section class="page wide" data-page="3">
+  <p class="eyebrow">chapter three</p>
+  <h1>Me and You = <em>us ♥</em></h1>
+  <p class="lead">Here is us</p>
+  <!-- PHOTOS: do NOT edit here. Photos & captions are set in script.js (CONFIG) -->
+  <div class="polaroids" id="polaroids"></div>
+  <div class="slideshow" data-slideshow>
+    <div class="slides"></div>
+    <div class="controls">
+      <button type="button" data-prev aria-label="Previous photo">‹</button>
+      <button type="button" data-play>Pause</button>
+      <button type="button" data-next aria-label="Next photo">›</button>
+    </div>
+  </div>
+  <div class="lightbox" hidden><img alt=""><p></p></div>
+</section>
+
+<!-- ============ PAGE 5: OUR SONG ============ -->
+<section class="page narrow center" data-page="4">
+  <p class="eyebrow">chapter four</p>
+  <h1>Our <em>song.</em></h1>
+  <div class="vinyl" aria-hidden="true"><span class="label"></span></div>
+  <!-- SONG: do NOT edit here. File name & title are set in script.js (CONFIG) -->
+  <audio id="audio" preload="metadata"></audio>
+  <p class="hand" id="songTitle"></p>
+  <div class="player">
+    <button type="button" id="playBtn" class="btn btn-main">▶ Play</button>
+    <div class="progress" id="progress"><span id="bar"></span></div>
+    <span id="time" class="time">0:00</span>
+  </div>
+  <p class="note" id="musicNote" hidden>Song not found. Check the file name in script.js (CONFIG).</p>
+  <div class="slideshow" data-slideshow>
+    <div class="slides"></div>
+    <div class="controls">
+      <button type="button" data-prev aria-label="Previous">‹</button>
+      <button type="button" data-next aria-label="Next">›</button>
+    </div>
+  </div>
+  <!-- EDIT: why this song matters -->
+  <p class="lead">The song that always reminds me of you</p>
+</section>
+
+<!-- ============ PAGE 6: PROMISES ============ -->
+<section class="page wide" data-page="5">
+  <p class="eyebrow">chapter five</p>
+  <h1>I will <em>do better.</em></h1>
+  <p class="lead">Tap a card to reveal a promise.</p>
+  <div class="cards">
+    <!-- EDIT: write promises you will really keep -->
+    <button class="flip" type="button"><span class="front">Promise 1</span><span class="back">I'll be the Old me back</span></button>
+    <button class="flip" type="button"><span class="front">Promise 2</span><span class="back">I'll lower my EGO</span></button>
+    <button class="flip" type="button"><span class="front">Promise 3</span><span class="back">I'll never make you feel alone and all by youreself</span></button>
+    <button class="flip" type="button"><span class="front">Promise 4</span><span class="back">I'll always mae you feel lobed and never leave you </span></button>
+  </div>
+  <h2>Date-night coupons</h2>
+  <div class="coupons">
+    <!-- EDIT: coupon ideas. She taps to redeem -->
+    <button class="coupon" type="button"><b>Ice-Coffee for life</b><small>tap to redeem</small></button>
+    <button class="coupon" type="button"><b>ME for Life</b><small>tap to redeem</small></button>
+    <button class="coupon" type="button"><b>Anything you say</b><small>tap to redeem</small></button>
+  </div>
+</section>
+
+<!-- ============ PAGE 7: FINALE ============ -->
+<section class="page narrow center" data-page="6">
+  <p class="eyebrow">the last page</p>
+  <h1>If you&rsquo;ll <em>let me...</em></h1>
+  <div class="divider" aria-hidden="true">❦</div>
+  <!-- EDIT: your gentle request -->
+  <p class="lead">I know I dont deserve a single more chance from you but all i need is you for the rest of my life ill change ill defenately for you just please..... </p>
+  <div class="answer">
+    <button type="button" class="btn btn-main" data-yes>Yess</button>
+    <button type="button" class="btn btn-ghost" data-later>Pleaseee</button>
+  </div>
+  <p class="reply" hidden></p>
+</section>
+
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+
+<!-- ============ NAVIGATION + SECRET ============ -->
+<footer class="site-footer">
+  <button class="secret-heart" type="button" aria-label="A hidden message">♥</button>
+  <!-- EDIT: hidden message -->
+  <p class="secret-msg" hidden>You found my secret: I love you more than I can write.</p>
+</footer>
+<nav class="pager" aria-label="Page navigation">
+  <button type="button" id="prevBtn">← Back</button>
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <button type="button" id="nextBtn">Next →</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
